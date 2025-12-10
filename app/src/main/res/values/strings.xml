@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ke8</string>
+    <string name="my_tasks">Tugas Saya</string>
+    <string name="today">HARI INI</string>
+    <string name="empty_state_image_desc">Gambar yang menunjukkan tidak ada tugas</string>
+    <string name="no_tasks_yet">Belum ada tugas</string>
+    <string name="empty_state_message">Tambahkan tugas baru untuk memulai!</string>
+    <string name="add_task_button_desc">Tombol untuk menambahkan tugas baru</string>
+</resources>

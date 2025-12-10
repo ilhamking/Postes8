@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="primaryPurple">#6200EE</color>
+    <color name="bgDialog">#FFFFFF</color>
+    <color name="inputGrayFill">#F0F0F0</color>
+    <color name="bgDateChip">#E8E0F9</color>
+    <color name="deleteRed">#FF6B6B</color>
+</resources>
